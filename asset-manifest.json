@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-gifs/static/css/main.4634c9bd.css",
+    "main.js": "/react-gifs/static/js/main.0d913eab.js",
+    "index.html": "/react-gifs/index.html",
+    "main.4634c9bd.css.map": "/react-gifs/static/css/main.4634c9bd.css.map",
+    "main.0d913eab.js.map": "/react-gifs/static/js/main.0d913eab.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4634c9bd.css",
+    "static/js/main.0d913eab.js"
+  ]
+}
